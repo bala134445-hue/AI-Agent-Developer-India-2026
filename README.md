@@ -63,9 +63,7 @@ A DBERT-published 2026 report discusses the following indicative salary bands:
 
 These are reported figures, not independently verified national salary averages.
 
-### Reference
 
-https://dbert.in/blog/ai-agent-developer-salary-2026
 
 ### Goal
 
